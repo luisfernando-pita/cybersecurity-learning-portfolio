@@ -174,7 +174,7 @@ También comprendí la importancia de revisar el alcance de las reglas generales
 
 Estos conocimientos son relevantes para tareas de administración de redes, control de acceso y análisis de tráfico dentro de un entorno de ciberseguridad.
 
-## 10. Herramientas utilizadas
+## 9. Herramientas utilizadas
 
 - Cisco Packet Tracer 9.0.0.
 - Router Cisco 1941.
